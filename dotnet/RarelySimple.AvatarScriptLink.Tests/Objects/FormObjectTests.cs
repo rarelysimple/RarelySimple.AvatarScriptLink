@@ -15,12 +15,12 @@ namespace RarelySimple.AvatarScriptLink.Tests.Objects
 
         [TestMethod]
         [TestCategory("FormObject")]
-        public void FormObject_OtherRowsObject_IsNotEmpty()
+        public void FormObject_OtherRowsObject_IsEmpty()
         {
             FormObject formObject = FormObject.Initialize();
-            List<RowObject> expected = [];
             var actual = formObject.OtherRows;
-            Assert.AreNotEqual(expected, actual);
+            Assert.IsNotNull(actual);
+            Assert.IsEmpty(actual);
         }
 
         [TestMethod]

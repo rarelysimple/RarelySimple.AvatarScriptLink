@@ -68,12 +68,12 @@ namespace RarelySimple.AvatarScriptLink.Tests.Objects
 
         [TestMethod]
         [TestCategory("OptionObject2015")]
-        public void OptionObject2015_Forms_IsNotEmpty()
+        public void OptionObject2015_Forms_IsEmpty()
         {
             OptionObject2015 optionObject = OptionObject2015.Initialize();
-            var expected = new List<FormObject>();
             var actual = optionObject.Forms;
-            Assert.AreNotEqual(expected, actual);
+            Assert.IsNotNull(actual);
+            Assert.IsEmpty(actual);
         }
 
         [TestMethod]
